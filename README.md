@@ -34,7 +34,7 @@ User Question -> Planner -> Retriever -> Evaluator -> Generator -> Answer
 Node          | Signal                        | Method
 --------------|-------------------------------|-------------------------
 Planner       | Wasserstein semantic divergence| PCA + W1 distance
-Evaluator     | Iteration count -> P(Fail)    | Logistic proxy
+Evaluator     | Wasserstein semantic divergence| PCA + W1 distance
 Generator     | P(True) self-evaluation       | Token logprob
 Overall       | BN posterior                  | Deterministic OR gate
 
